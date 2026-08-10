@@ -25,7 +25,7 @@ const contact = {
   organization: 'Omani Unified Bureau for the Orange Card S.A.O.C.',
   title: 'IT Manager',
   phone: '+96899252088',
-  email: 'Taleb@orangecard.com.om',
+  email: 'ebatiha@orangecard.com.om',
   website: 'https://www.orangecard.com.om',
   address: 'P.O. Box 164, P.C. 122, Ruwi, Muscat, Sultanate of Oman'
 };
